@@ -1,0 +1,6 @@
+{
+  "git.enableSmartCommit": true,
+  "git.smartCommitChanges": "all",
+  "git.postCommitCommand": "push",
+  "git.autofetch": true
+}
